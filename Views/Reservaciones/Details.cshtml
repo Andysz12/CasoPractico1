@@ -1,0 +1,117 @@
+@model CasoPractico1.Models.Reservacion
+
+@{
+    ViewData["Title"] = "Detalle de Reservación";
+
+    int dias = (Model.FechaFinReserva - Model.FechaInicioReserva).Days;
+
+    if (dias <= 0)
+    {
+        dias = 1;
+    }
+}
+
+<h2>Detalle de Reservación</h2>
+
+<h4>Reservación #@Model.Id</h4>
+
+<hr />
+
+<div class="card">
+    <div class="card-header bg-primary text-white">
+        Información de la Reservación
+    </div>
+
+    <div class="card-body">
+
+        <dl class="row">
+
+            <dt class="col-sm-4">Habitación</dt>
+            <dd class="col-sm-8">
+                @Model.Habitacion?.NombreDeHabitacion
+            </dd>
+
+            <dt class="col-sm-4">Código de Habitación</dt>
+            <dd class="col-sm-8">
+                @Model.Habitacion?.CodigoDeHabitacion
+            </dd>
+
+            <dt class="col-sm-4">Cliente</dt>
+            <dd class="col-sm-8">
+                @Model.NombreDeLaPersona
+            </dd>
+
+            <dt class="col-sm-4">Identificación</dt>
+            <dd class="col-sm-8">
+                @Model.Identificacion
+            </dd>
+
+            <dt class="col-sm-4">Teléfono</dt>
+            <dd class="col-sm-8">
+                @Model.Telefono
+            </dd>
+
+            <dt class="col-sm-4">Correo Electrónico</dt>
+            <dd class="col-sm-8">
+                @Model.Correo
+            </dd>
+
+            <dt class="col-sm-4">Dirección</dt>
+            <dd class="col-sm-8">
+                @Model.Direccion
+            </dd>
+
+            <dt class="col-sm-4">Fecha de Nacimiento</dt>
+            <dd class="col-sm-8">
+                @Model.FechaNacimiento.ToShortDateString()
+            </dd>
+
+            <dt class="col-sm-4">Fecha de Inicio</dt>
+            <dd class="col-sm-8">
+                @Model.FechaInicioReserva.ToShortDateString()
+            </dd>
+
+            <dt class="col-sm-4">Fecha de Finalización</dt>
+            <dd class="col-sm-8">
+                @Model.FechaFinReserva.ToShortDateString()
+            </dd>
+
+            <dt class="col-sm-4">Cantidad de Días</dt>
+            <dd class="col-sm-8">
+                @dias
+            </dd>
+
+            <dt class="col-sm-4">Costo de Limpieza</dt>
+            <dd class="col-sm-8">
+                ₡ @Model.Habitacion?.CostoDeLimpieza.ToString("N2")
+            </dd>
+
+            <dt class="col-sm-4">Costo por Noche</dt>
+            <dd class="col-sm-8">
+                ₡ @Model.Habitacion?.CostoDeReserva.ToString("N2")
+            </dd>
+
+            <dt class="col-sm-4">Fecha de Registro</dt>
+            <dd class="col-sm-8">
+                @Model.FechaDeRegistro.ToString("dd/MM/yyyy HH:mm")
+            </dd>
+
+            <dt class="col-sm-4"><strong>Monto Total</strong></dt>
+            <dd class="col-sm-8">
+                <strong class="text-success">
+                    ₡ @Model.MontoTotal.ToString("N2")
+                </strong>
+            </dd>
+
+        </dl>
+
+    </div>
+</div>
+
+<br />
+
+<a asp-action="Historial"
+   asp-route-idHabitacion="@Model.IdHabitacion"
+   class="btn btn-secondary">
+    Regresar
+</a>

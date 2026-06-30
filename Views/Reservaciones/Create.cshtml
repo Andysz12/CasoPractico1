@@ -1,0 +1,87 @@
+@model CasoPractico1.Models.Reservacion
+
+@{
+    ViewData["Title"] = "Nueva Reservación";
+}
+
+<h2>Nueva Reservación</h2>
+
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+
+        <form asp-action="Create">
+
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <input asp-for="IdHabitacion" type="hidden" />
+
+            <div class="mb-3">
+                <label asp-for="NombreDeLaPersona" class="form-label">Nombre Completo</label>
+                <input asp-for="NombreDeLaPersona" class="form-control" />
+                <span asp-validation-for="NombreDeLaPersona" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Identificacion" class="form-label">Identificación</label>
+                <input asp-for="Identificacion" class="form-control" />
+                <span asp-validation-for="Identificacion" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Telefono" class="form-label">Teléfono</label>
+                <input asp-for="Telefono" class="form-control" />
+                <span asp-validation-for="Telefono" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Correo" class="form-label">Correo</label>
+                <input asp-for="Correo" class="form-control" />
+                <span asp-validation-for="Correo" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="FechaNacimiento" class="form-label">Fecha de Nacimiento</label>
+                <input asp-for="FechaNacimiento" type="date" class="form-control" />
+                <span asp-validation-for="FechaNacimiento" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Direccion" class="form-label">Dirección</label>
+                <textarea asp-for="Direccion" class="form-control"></textarea>
+                <span asp-validation-for="Direccion" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="FechaInicioReserva" class="form-label">Fecha Inicio</label>
+                <input asp-for="FechaInicioReserva" type="date" class="form-control" />
+                <span asp-validation-for="FechaInicioReserva" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="FechaFinReserva" class="form-label">Fecha Fin</label>
+                <input asp-for="FechaFinReserva" type="date" class="form-control" />
+                <span asp-validation-for="FechaFinReserva" class="text-danger"></span>
+            </div>
+
+            <button type="submit" class="btn btn-success">
+                Guardar Reservación
+            </button>
+
+            <a asp-action="Historial"
+               asp-route-idHabitacion="@Model.IdHabitacion"
+               class="btn btn-secondary">
+                Regresar
+            </a>
+
+        </form>
+
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,122 @@
+﻿@{
+    ViewData["Title"] = "Inicio";
+}
+
+<div class="p-5 mb-5 text-white rounded-4 shadow"
+     style="background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1400&q=80');
+    background-size:cover;
+    background-position:center;">
+
+    <div class="container py-5">
+
+        <h1 class="display-3 fw-bold">
+            Hotel Paradise Resort
+        </h1>
+
+        <p class="lead mt-3">
+            Bienvenido a nuestro Sistema de Gestión Hotelera.
+            Administre habitaciones y reservaciones de una manera
+            rápida, segura y eficiente.
+        </p>
+
+        <div class="mt-4">
+
+            <a asp-controller="Habitaciones"
+               asp-action="Index"
+               class="btn btn-warning btn-lg me-3">
+                Ver Habitaciones
+            </a>
+
+            <a asp-controller="Reservaciones"
+               asp-action="Buscar"
+               class="btn btn-outline-light btn-lg">
+                Buscar Reservación
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="row text-center">
+
+    <div class="col-md-4 mb-4">
+
+        <div class="card shadow h-100">
+
+            <div class="card-body">
+
+                <h1>🛏</h1>
+
+                <h4>Habitaciones Premium</h4>
+
+                <p>
+                    Habitaciones cómodas, modernas y equipadas para
+                    brindar la mejor experiencia a nuestros huéspedes.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-4 mb-4">
+
+        <div class="card shadow h-100">
+
+            <div class="card-body">
+
+                <h1>🏊</h1>
+
+                <h4>Servicios Exclusivos</h4>
+
+                <p>
+                    Piscina, restaurante, spa, gimnasio y atención
+                    personalizada durante toda su estadía.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-4 mb-4">
+
+        <div class="card shadow h-100">
+
+            <div class="card-body">
+
+                <h1>📅</h1>
+
+                <h4>Reservaciones</h4>
+
+                <p>
+                    Consulte habitaciones disponibles y gestione
+                    reservaciones de forma sencilla.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<hr class="my-5" />
+
+<div class="text-center">
+
+    <h2 class="fw-bold">
+        Hotel Paradise Resort
+    </h2>
+
+    <p class="lead">
+        Donde el confort y la excelencia se encuentran.
+    </p>
+
+</div>
