@@ -1,0 +1,48 @@
+﻿@model IEnumerable<CasoPractico1.Abstracciones.ModelosParaUI.Habitaciones.ReservaAdministrativaDto>
+
+@{
+    ViewBag.Title = "Reserva Administrativa";
+}
+
+<h2>Reserva Administrativa</h2>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Identificación</th>
+            <th>Teléfono</th>
+            <th>Correo</th>
+            <th>Fecha Nacimiento</th>
+            <th>Dirección</th>
+            <th>Monto Total</th>
+            <th>Fecha Inicio</th>
+            <th>Fecha Fin</th>
+            <th>Fecha Registro</th>
+            <th>Habitación</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@Html.DisplayFor(modelItem => item.NombreDeLaPersona)</td>
+                <td>@Html.DisplayFor(modelItem => item.Identificacion)</td>
+                <td>@Html.DisplayFor(modelItem => item.Telefono)</td>
+                <td>@Html.DisplayFor(modelItem => item.Correo)</td>
+                <td>@Html.DisplayFor(modelItem => item.FechaNacimiento)</td>
+                <td>@Html.DisplayFor(modelItem => item.Direccion)</td>
+                <td>@Html.DisplayFor(modelItem => item.MontoTotal)</td>
+                <td>@Html.DisplayFor(modelItem => item.FechaInicioReserva)</td>
+                <td>@Html.DisplayFor(modelItem => item.FechaFinReserva)</td>
+                <td>@Html.DisplayFor(modelItem => item.FechaDeRegistro)</td>
+                <td>@Html.DisplayFor(modelItem => item.IdHabitacion)</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<p>
+    @Html.ActionLink("Volver", "Index", "Habitaciones", null, new { @class = "btn btn-secondary" })
+</p>

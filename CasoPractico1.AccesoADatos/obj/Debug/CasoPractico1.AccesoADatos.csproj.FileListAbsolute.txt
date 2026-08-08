@@ -1,0 +1,42 @@
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera.AccesoADatos\bin\Debug\CasoPractico1_AaronAguilera.AccesoADatos.dll.config
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera.AccesoADatos\bin\Debug\CasoPractico1_AaronAguilera.AccesoADatos.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera.AccesoADatos\bin\Debug\CasoPractico1_AaronAguilera.AccesoADatos.pdb
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera.AccesoADatos\bin\Debug\CasoPractico1_AaronAguilera.Abstracciones.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera.AccesoADatos\bin\Debug\EntityFramework.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera.AccesoADatos\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera.AccesoADatos\bin\Debug\CasoPractico1_AaronAguilera.Abstracciones.pdb
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera.AccesoADatos\bin\Debug\EntityFramework.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera.AccesoADatos\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera.AccesoADatos\obj\Debug\CasoPractico1.AccesoADatos.csproj.AssemblyReference.cache
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera.AccesoADatos\obj\Debug\CasoPractico1.AccesoADatos.csproj.CoreCompileInputs.cache
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera.AccesoADatos\obj\Debug\CasoPrac.B2743163.Up2Date
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera.AccesoADatos\obj\Debug\CasoPractico1_AaronAguilera.AccesoADatos.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera.AccesoADatos\obj\Debug\CasoPractico1_AaronAguilera.AccesoADatos.pdb
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\CasoPractico1_AaronAguilera.AccesoADatos.dll.config
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\CasoPractico1_AaronAguilera.AccesoADatos.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\CasoPractico1_AaronAguilera.AccesoADatos.pdb
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\CasoPractico1_AaronAguilera.Abstracciones.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\EntityFramework.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\CasoPractico1_AaronAguilera.Abstracciones.pdb
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\EntityFramework.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1.AccesoADatos\obj\Debug\CasoPractico1.AccesoADatos.csproj.AssemblyReference.cache
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1.AccesoADatos\obj\Debug\CasoPractico1.AccesoADatos.csproj.CoreCompileInputs.cache
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1.AccesoADatos\obj\Debug\CasoPrac.B2743163.Up2Date
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1.AccesoADatos\obj\Debug\CasoPractico1_AaronAguilera.AccesoADatos.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1.AccesoADatos\obj\Debug\CasoPractico1_AaronAguilera.AccesoADatos.pdb
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\CasoPractico1_AaronAguilera.AccesoADatos.dll.config
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\CasoPractico1_AaronAguilera.AccesoADatos.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\CasoPractico1_AaronAguilera.AccesoADatos.pdb
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\CasoPractico1_AaronAguilera.Abstracciones.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\EntityFramework.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\CasoPractico1_AaronAguilera.Abstracciones.pdb
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\EntityFramework.xml
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1.AccesoADatos\obj\Debug\CasoPractico1.AccesoADatos.csproj.AssemblyReference.cache
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1.AccesoADatos\obj\Debug\CasoPractico1.AccesoADatos.csproj.CoreCompileInputs.cache
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1.AccesoADatos\obj\Debug\CasoPrac.B2743163.Up2Date
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1.AccesoADatos\obj\Debug\CasoPractico1_AaronAguilera.AccesoADatos.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1.AccesoADatos\obj\Debug\CasoPractico1_AaronAguilera.AccesoADatos.pdb

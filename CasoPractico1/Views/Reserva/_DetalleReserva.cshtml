@@ -1,0 +1,102 @@
+﻿@model CasoPractico1.Abstracciones.ModelosParaUI.Habitaciones.ReservaDto
+
+<div class="table-responsive">
+    <table class="table table-bordered">
+        <tbody>
+            <tr>
+                <th>Nombre</th>
+                <td>@Model.NombreDeLaPersona</td>
+            </tr>
+
+            <tr>
+                <th>Identificación</th>
+                <td>@Model.Identificacion</td>
+            </tr>
+
+            <tr>
+                <th>Teléfono</th>
+                <td>@Model.Telefono</td>
+            </tr>
+
+            <tr>
+                <th>Correo</th>
+                <td>@Model.Correo</td>
+            </tr>
+
+            <tr>
+                <th>Fecha de Nacimiento</th>
+                <td>@Model.FechaNacimiento.ToString("dd/MM/yyyy")</td>
+            </tr>
+
+            <tr>
+                <th>Dirección</th>
+                <td>@Model.Direccion</td>
+            </tr>
+
+            <tr>
+                <th>Código de Habitación</th>
+                <td>@Model.id</td>
+            </tr>
+
+            <tr>
+                <th>Tipo de Habitación</th>
+                <td>
+                    @{
+                        string tipo = "";
+
+                        switch (Model.tipoHabitacion)
+                        {
+                            case 1:
+                                tipo = "Junior";
+                                break;
+
+                            case 2:
+                                tipo = "Superior";
+                                break;
+
+                            case 3:
+                                tipo = "Suite";
+                                break;
+
+                            default:
+                                tipo = "Desconocido";
+                                break;
+                        }
+                    }
+
+                    @tipo
+                </td>
+            </tr>
+
+            <tr>
+                <th>Cantidad de Huéspedes</th>
+                <td>@Model.cantHuespedes</td>
+            </tr>
+
+            <tr>
+                <th>Costo de Reserva</th>
+                <td>@Model.costoReserva.ToString("N2")</td>
+            </tr>
+
+            <tr>
+                <th>Monto Total</th>
+                <td>@Model.MontoTotal.ToString("N2")</td>
+            </tr>
+
+            <tr>
+                <th>Fecha Inicio</th>
+                <td>@Model.FechaInicioReserva.ToString("dd/MM/yyyy")</td>
+            </tr>
+
+            <tr>
+                <th>Fecha Fin</th>
+                <td>@Model.FechaFinReserva.ToString("dd/MM/yyyy")</td>
+            </tr>
+
+            <tr>
+                <th>Fecha de Registro</th>
+                <td>@Model.FechaDeRegistro.ToString("dd/MM/yyyy")</td>
+            </tr>
+        </tbody>
+    </table>
+</div>

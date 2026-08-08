@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rjosu\\Downloads\\CasosPresencial\\CasoPractico\\CasoPractico1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E2B166A0-849D-44A8-8FE3-400EA4C4301C}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|c:\\users\\rjosu\\downloads\\casospresencial\\casopractico\\casopractico1\\casopractico1.logicadenegocio\\general\\gestiondefechas\\fecha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2B166A0-849D-44A8-8FE3-400EA4C4301C}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|solutionrelative:casopractico1.logicadenegocio\\general\\gestiondefechas\\fecha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Fecha.cs",
+              "DocumentMoniker": "C:\\Users\\rjosu\\Downloads\\CasosPresencial\\CasoPractico\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\General\\GestionDeFechas\\Fecha.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.LogicaDeNegocio\\General\\GestionDeFechas\\Fecha.cs",
+              "ToolTip": "C:\\Users\\rjosu\\Downloads\\CasosPresencial\\CasoPractico\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\General\\GestionDeFechas\\Fecha.cs",
+              "RelativeToolTip": "CasoPractico1.LogicaDeNegocio\\General\\GestionDeFechas\\Fecha.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T00:30:52.213Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

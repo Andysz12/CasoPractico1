@@ -1,0 +1,270 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1\\CasoPractico1.UI.csproj|c:\\users\\andy1\\onedrive\\documentos\\octavo cuatri\\casopractico1\\casopractico1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1\\CasoPractico1.UI.csproj|solutionrelative:casopractico1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1\\CasoPractico1.UI.csproj|c:\\users\\andy1\\onedrive\\documentos\\octavo cuatri\\casopractico1\\casopractico1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1\\CasoPractico1.UI.csproj|solutionrelative:casopractico1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1\\CasoPractico1.UI.csproj|c:\\users\\andy1\\onedrive\\documentos\\octavo cuatri\\casopractico1\\casopractico1\\views\\habitaciones\\reservaadministrativa.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1\\CasoPractico1.UI.csproj|solutionrelative:casopractico1\\views\\habitaciones\\reservaadministrativa.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1\\CasoPractico1.UI.csproj|c:\\users\\andy1\\onedrive\\documentos\\octavo cuatri\\casopractico1\\casopractico1\\controllers\\habitacionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1\\CasoPractico1.UI.csproj|solutionrelative:casopractico1\\controllers\\habitacionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|c:\\users\\andy1\\onedrive\\documentos\\octavo cuatri\\casopractico1\\casopractico1.abstracciones\\logicadenegocios\\habitaciones\\listarreservaporhabitacion\\ilistarreservaporhabitacionln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\logicadenegocios\\habitaciones\\listarreservaporhabitacion\\ilistarreservaporhabitacionln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2B166A0-849D-44A8-8FE3-400EA4C4301C}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|c:\\users\\andy1\\onedrive\\documentos\\octavo cuatri\\casopractico1\\casopractico1.logicadenegocio\\habitaciones\\listarreservaporhabitacion\\listarreservaporhabitacionln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2B166A0-849D-44A8-8FE3-400EA4C4301C}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|solutionrelative:casopractico1.logicadenegocio\\habitaciones\\listarreservaporhabitacion\\listarreservaporhabitacionln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|c:\\users\\andy1\\onedrive\\documentos\\octavo cuatri\\casopractico1\\casopractico1.abstracciones\\accesoadatos\\habitaciones\\listarreservaporhabitacion\\ilistarreservaporhabitacionad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\accesoadatos\\habitaciones\\listarreservaporhabitacion\\ilistarreservaporhabitacionad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|c:\\users\\andy1\\onedrive\\documentos\\octavo cuatri\\casopractico1\\casopractico1.accesoadatos\\habitaciones\\listarreservaporhabitacion\\listarreservaporhabitacionad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\habitaciones\\listarreservaporhabitacion\\listarreservaporhabitacionad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1\\CasoPractico1.UI.csproj|c:\\users\\andy1\\onedrive\\documentos\\octavo cuatri\\casopractico1\\casopractico1\\controllers\\reservacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1\\CasoPractico1.UI.csproj|solutionrelative:casopractico1\\controllers\\reservacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1\\CasoPractico1.UI.csproj|c:\\users\\andy1\\onedrive\\documentos\\octavo cuatri\\casopractico1\\casopractico1\\views\\reserva\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1\\CasoPractico1.UI.csproj|solutionrelative:casopractico1\\views\\reserva\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2B166A0-849D-44A8-8FE3-400EA4C4301C}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|c:\\users\\andy1\\onedrive\\documentos\\octavo cuatri\\casopractico1\\casopractico1.logicadenegocio\\reserva\\agregarreserva\\agregarreservaln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2B166A0-849D-44A8-8FE3-400EA4C4301C}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|solutionrelative:casopractico1.logicadenegocio\\reserva\\agregarreserva\\agregarreservaln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1\\CasoPractico1.UI.csproj|c:\\users\\andy1\\onedrive\\documentos\\octavo cuatri\\casopractico1\\casopractico1\\views\\reserva\\_detallereserva.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1\\CasoPractico1.UI.csproj|solutionrelative:casopractico1\\views\\reserva\\_detallereserva.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|c:\\users\\andy1\\onedrive\\documentos\\octavo cuatri\\casopractico1\\casopractico1.accesoadatos\\reserva\\listarreservaporid\\listarreservaporidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\reserva\\listarreservaporid\\listarreservaporidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|c:\\users\\andy1\\onedrive\\documentos\\octavo cuatri\\casopractico1\\casopractico1.abstracciones\\modelosparaui\\habitaciones\\reservadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\modelosparaui\\habitaciones\\reservadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1\\Views\\Home\\Index.cshtml*",
+              "RelativeToolTip": "CasoPractico1\\Views\\Home\\Index.cshtml*",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAUwGcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-08T05:24:44.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReservaAdministrativa.cshtml",
+              "DocumentMoniker": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1\\Views\\Habitaciones\\ReservaAdministrativa.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1\\Views\\Habitaciones\\ReservaAdministrativa.cshtml",
+              "ToolTip": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1\\Views\\Habitaciones\\ReservaAdministrativa.cshtml",
+              "RelativeToolTip": "CasoPractico1\\Views\\Habitaciones\\ReservaAdministrativa.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAAC8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-08T05:02:50.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HabitacionesController.cs",
+              "DocumentMoniker": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1\\Controllers\\HabitacionesController.cs",
+              "RelativeDocumentMoniker": "CasoPractico1\\Controllers\\HabitacionesController.cs",
+              "ToolTip": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1\\Controllers\\HabitacionesController.cs",
+              "RelativeToolTip": "CasoPractico1\\Controllers\\HabitacionesController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAUwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T04:44:48.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IListarReservaPorHabitacionLN.cs",
+              "DocumentMoniker": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocios\\Habitaciones\\ListarReservaPorHabitacion\\IListarReservaPorHabitacionLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\LogicaDeNegocios\\Habitaciones\\ListarReservaPorHabitacion\\IListarReservaPorHabitacionLN.cs",
+              "ToolTip": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocios\\Habitaciones\\ListarReservaPorHabitacion\\IListarReservaPorHabitacionLN.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\LogicaDeNegocios\\Habitaciones\\ListarReservaPorHabitacion\\IListarReservaPorHabitacionLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T04:43:13.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ListarReservaPorHabitacionLN.cs",
+              "DocumentMoniker": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Habitaciones\\ListarReservaPorHabitacion\\ListarReservaPorHabitacionLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.LogicaDeNegocio\\Habitaciones\\ListarReservaPorHabitacion\\ListarReservaPorHabitacionLN.cs",
+              "ToolTip": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Habitaciones\\ListarReservaPorHabitacion\\ListarReservaPorHabitacionLN.cs",
+              "RelativeToolTip": "CasoPractico1.LogicaDeNegocio\\Habitaciones\\ListarReservaPorHabitacion\\ListarReservaPorHabitacionLN.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAwwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T04:39:37.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IListarReservaPorHabitacionAD.cs",
+              "DocumentMoniker": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1.Abstracciones\\AccesoADatos\\Habitaciones\\ListarReservaPorHabitacion\\IListarReservaPorHabitacionAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\AccesoADatos\\Habitaciones\\ListarReservaPorHabitacion\\IListarReservaPorHabitacionAD.cs",
+              "ToolTip": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1.Abstracciones\\AccesoADatos\\Habitaciones\\ListarReservaPorHabitacion\\IListarReservaPorHabitacionAD.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\AccesoADatos\\Habitaciones\\ListarReservaPorHabitacion\\IListarReservaPorHabitacionAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T04:38:22.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ListarReservaPorHabitacionAD.cs",
+              "DocumentMoniker": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1.AccesoADatos\\Habitaciones\\ListarReservaPorHabitacion\\ListarReservaPorHabitacionAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Habitaciones\\ListarReservaPorHabitacion\\ListarReservaPorHabitacionAD.cs",
+              "ToolTip": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1.AccesoADatos\\Habitaciones\\ListarReservaPorHabitacion\\ListarReservaPorHabitacionAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Habitaciones\\ListarReservaPorHabitacion\\ListarReservaPorHabitacionAD.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAswD0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T04:33:30.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CasoPractico1\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAhwC8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-08T04:21:49.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AgregarReservaLN.cs",
+              "DocumentMoniker": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Reserva\\AgregarReserva\\AgregarReservaLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.LogicaDeNegocio\\Reserva\\AgregarReserva\\AgregarReservaLN.cs",
+              "ToolTip": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Reserva\\AgregarReserva\\AgregarReservaLN.cs",
+              "RelativeToolTip": "CasoPractico1.LogicaDeNegocio\\Reserva\\AgregarReserva\\AgregarReservaLN.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwB4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T06:40:48.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1\\Views\\Reserva\\Details.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1\\Views\\Reserva\\Details.cshtml",
+              "ToolTip": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1\\Views\\Reserva\\Details.cshtml",
+              "RelativeToolTip": "CasoPractico1\\Views\\Reserva\\Details.cshtml",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAGMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-07T06:35:30.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ReservaController.cs",
+              "DocumentMoniker": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1\\Controllers\\ReservaController.cs",
+              "RelativeDocumentMoniker": "CasoPractico1\\Controllers\\ReservaController.cs",
+              "ToolTip": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1\\Controllers\\ReservaController.cs",
+              "RelativeToolTip": "CasoPractico1\\Controllers\\ReservaController.cs",
+              "ViewState": "AgIAAA8BAAAAAAAAAAAAAA8BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T06:32:37.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_DetalleReserva.cshtml",
+              "DocumentMoniker": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1\\Views\\Reserva\\_DetalleReserva.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1\\Views\\Reserva\\_DetalleReserva.cshtml",
+              "ToolTip": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1\\Views\\Reserva\\_DetalleReserva.cshtml",
+              "RelativeToolTip": "CasoPractico1\\Views\\Reserva\\_DetalleReserva.cshtml",
+              "ViewState": "AgIAADoAAAAAAAAAAAAmwFMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-07T06:27:09.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ListarReservaPorIdAD.cs",
+              "DocumentMoniker": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1.AccesoADatos\\Reserva\\ListarReservaPorId\\ListarReservaPorIdAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Reserva\\ListarReservaPorId\\ListarReservaPorIdAD.cs",
+              "ToolTip": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1.AccesoADatos\\Reserva\\ListarReservaPorId\\ListarReservaPorIdAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Reserva\\ListarReservaPorId\\ListarReservaPorIdAD.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCgAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T06:26:18.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ReservaDto.cs",
+              "DocumentMoniker": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1.Abstracciones\\ModelosParaUI\\Habitaciones\\ReservaDto.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\ModelosParaUI\\Habitaciones\\ReservaDto.cs",
+              "ToolTip": "C:\\Users\\andy1\\OneDrive\\Documentos\\Octavo cuatri\\CasoPractico1\\CasoPractico1.Abstracciones\\ModelosParaUI\\Habitaciones\\ReservaDto.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\ModelosParaUI\\Habitaciones\\ReservaDto.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAIA+wCMAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T06:25:40.91Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

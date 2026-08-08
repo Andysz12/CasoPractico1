@@ -1,0 +1,335 @@
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\CasoPractico1_AaronAguilera.dll.config
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\CasoPractico1_AaronAguilera.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\CasoPractico1_AaronAguilera.pdb
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\csc.exe
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\csc.exe.config
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\csc.rsp
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\csi.exe
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\csi.exe.config
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\csi.rsp
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.AppContext.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.Console.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.IO.Compression.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.Net.Http.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.Net.Sockets.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.ValueTuple.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.Xml.XPath.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\vbc.exe
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\vbc.exe.config
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\vbc.rsp
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\VBCSCompiler.exe
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\Antlr3.Runtime.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\CasoPractico1_AaronAguilera.Abstracciones.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\CasoPractico1_AaronAguilera.LogicaDeNegocio.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\EntityFramework.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\EntityFramework.SqlServer.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\Newtonsoft.Json.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\System.Net.Http.Formatting.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\System.Web.Helpers.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\System.Web.Http.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\System.Web.Http.WebHost.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\System.Web.Mvc.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\System.Web.Optimization.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\System.Web.Razor.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\System.Web.WebPages.Deployment.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\System.Web.WebPages.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\System.Web.WebPages.Razor.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\WebGrease.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\CasoPractico1_AaronAguilera.AccesoADatos.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\CasoPractico1_AaronAguilera.Abstracciones.pdb
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\CasoPractico1_AaronAguilera.LogicaDeNegocio.pdb
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\EntityFramework.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\EntityFramework.SqlServer.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\System.Web.Helpers.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\System.Web.Mvc.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\System.Web.Optimization.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\System.Web.Razor.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\System.Web.WebPages.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\System.Web.WebPages.Deployment.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\System.Web.WebPages.Razor.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\Newtonsoft.Json.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\Antlr3.Runtime.pdb
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\System.Net.Http.Formatting.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\System.Web.Http.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\System.Web.Http.WebHost.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\CasoPractico1_AaronAguilera.AccesoADatos.pdb
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\CasoPractico1_AaronAguilera.AccesoADatos.dll.config
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\es\System.Web.Helpers.resources.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\es\System.Web.Mvc.resources.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\es\System.Web.Optimization.resources.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\es\System.Web.Razor.resources.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\es\System.Web.WebPages.resources.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\es\System.Web.WebPages.Deployment.resources.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\es\System.Web.WebPages.Razor.resources.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\es\System.Net.Http.Formatting.resources.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\es\System.Web.Http.resources.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\bin\es\System.Web.Http.WebHost.resources.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\obj\Debug\CasoPractico1.UI.csproj.AssemblyReference.cache
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\obj\Debug\CasoPractico1.UI.csproj.CoreCompileInputs.cache
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\obj\Debug\CasoPrac.F8FFF8EC.Up2Date
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\obj\Debug\CasoPractico1_AaronAguilera.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera\obj\Debug\CasoPractico1_AaronAguilera.pdb
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\obj\Debug\CasoPractico1.UI.csproj.AssemblyReference.cache
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\obj\Debug\CasoPractico1.UI.csproj.CoreCompileInputs.cache
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\obj\Debug\CasoPractico1_AaronAguilera.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\obj\Debug\CasoPractico1_AaronAguilera.pdb
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\CasoPractico1_AaronAguilera.dll.config
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\CasoPractico1_AaronAguilera.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\CasoPractico1_AaronAguilera.pdb
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\csc.exe
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\csc.exe.config
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\csc.rsp
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\csi.exe
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\csi.exe.config
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\csi.rsp
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.AppContext.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.Console.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.IO.Compression.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.Net.Http.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.Net.Sockets.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.ValueTuple.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.Xml.XPath.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\vbc.exe
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\vbc.exe.config
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\vbc.rsp
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\VBCSCompiler.exe
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\Antlr3.Runtime.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\CasoPractico1_AaronAguilera.Abstracciones.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\CasoPractico1_AaronAguilera.LogicaDeNegocio.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\EntityFramework.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\EntityFramework.SqlServer.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\Newtonsoft.Json.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\System.Net.Http.Formatting.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\System.Web.Helpers.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\System.Web.Http.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\System.Web.Http.WebHost.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\System.Web.Mvc.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\System.Web.Optimization.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\System.Web.Razor.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\System.Web.WebPages.Deployment.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\System.Web.WebPages.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\System.Web.WebPages.Razor.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\WebGrease.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\CasoPractico1_AaronAguilera.AccesoADatos.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\CasoPractico1_AaronAguilera.Abstracciones.pdb
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\CasoPractico1_AaronAguilera.LogicaDeNegocio.pdb
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\EntityFramework.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\EntityFramework.SqlServer.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\System.Web.Helpers.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\System.Web.Mvc.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\System.Web.Optimization.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\System.Web.Razor.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\System.Web.WebPages.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\System.Web.WebPages.Deployment.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\System.Web.WebPages.Razor.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\Newtonsoft.Json.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\Antlr3.Runtime.pdb
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\System.Net.Http.Formatting.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\System.Web.Http.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\System.Web.Http.WebHost.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\CasoPractico1_AaronAguilera.AccesoADatos.pdb
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\CasoPractico1_AaronAguilera.AccesoADatos.dll.config
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\es\System.Web.Helpers.resources.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\es\System.Web.Mvc.resources.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\es\System.Web.Optimization.resources.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\es\System.Web.Razor.resources.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\es\System.Web.WebPages.resources.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\es\System.Web.WebPages.Deployment.resources.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\es\System.Web.WebPages.Razor.resources.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\es\System.Net.Http.Formatting.resources.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\es\System.Web.Http.resources.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\bin\es\System.Web.Http.WebHost.resources.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1\obj\Debug\CasoPrac.F8FFF8EC.Up2Date
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\CasoPractico1_AaronAguilera.dll.config
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\CasoPractico1_AaronAguilera.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\CasoPractico1_AaronAguilera.pdb
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\csc.exe
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\csc.exe.config
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\csc.rsp
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\csi.exe
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\csi.exe.config
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\csi.rsp
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.AppContext.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.Console.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.IO.Compression.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.Net.Http.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.Net.Sockets.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.ValueTuple.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.Xml.XPath.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\vbc.exe
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\vbc.exe.config
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\vbc.rsp
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\VBCSCompiler.exe
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\Antlr3.Runtime.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\CasoPractico1_AaronAguilera.Abstracciones.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\CasoPractico1_AaronAguilera.LogicaDeNegocio.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\EntityFramework.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\EntityFramework.SqlServer.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\Microsoft.AspNet.Identity.Core.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\Microsoft.AspNet.Identity.Owin.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\Microsoft.Owin.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\Microsoft.Owin.Host.SystemWeb.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\Microsoft.Owin.Security.Cookies.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\Microsoft.Owin.Security.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\Microsoft.Owin.Security.OAuth.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\Newtonsoft.Json.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\Owin.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\System.Net.Http.Formatting.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\System.Web.Helpers.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\System.Web.Http.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\System.Web.Http.WebHost.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\System.Web.Mvc.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\System.Web.Optimization.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\System.Web.Razor.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\System.Web.WebPages.Deployment.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\System.Web.WebPages.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\System.Web.WebPages.Razor.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\WebGrease.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\CasoPractico1_AaronAguilera.AccesoADatos.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\CasoPractico1_AaronAguilera.Abstracciones.pdb
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\CasoPractico1_AaronAguilera.LogicaDeNegocio.pdb
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\EntityFramework.xml
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\EntityFramework.SqlServer.xml
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\Microsoft.AspNet.Identity.Core.xml
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\Microsoft.AspNet.Identity.Owin.xml
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\Microsoft.Owin.xml
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\Microsoft.Owin.Host.SystemWeb.xml
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\Microsoft.Owin.Security.xml
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\Microsoft.Owin.Security.Cookies.xml
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\Microsoft.Owin.Security.OAuth.xml
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\System.Web.Helpers.xml
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\System.Web.Mvc.xml
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\System.Web.Optimization.xml
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\System.Web.Razor.xml
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\System.Web.WebPages.xml
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\System.Web.WebPages.Deployment.xml
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\System.Web.WebPages.Razor.xml
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\Newtonsoft.Json.xml
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\Antlr3.Runtime.pdb
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\System.Net.Http.Formatting.xml
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\System.Web.Http.xml
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\System.Web.Http.WebHost.xml
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\CasoPractico1_AaronAguilera.AccesoADatos.pdb
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\CasoPractico1_AaronAguilera.AccesoADatos.dll.config
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\es\System.Web.Helpers.resources.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\es\System.Web.Mvc.resources.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\es\System.Web.Optimization.resources.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\es\System.Web.Razor.resources.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\es\System.Web.WebPages.resources.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\es\System.Web.WebPages.Deployment.resources.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\es\System.Web.WebPages.Razor.resources.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\es\System.Net.Http.Formatting.resources.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\es\System.Web.Http.resources.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\bin\es\System.Web.Http.WebHost.resources.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\obj\Debug\CasoPractico1.UI.csproj.AssemblyReference.cache
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\obj\Debug\CasoPractico1.UI.csproj.CoreCompileInputs.cache
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\obj\Debug\CasoPrac.F8FFF8EC.Up2Date
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\obj\Debug\CasoPractico1_AaronAguilera.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1\obj\Debug\CasoPractico1_AaronAguilera.pdb

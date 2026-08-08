@@ -1,0 +1,239 @@
+﻿@model IEnumerable<CasoPractico1.Abstracciones.ModelosParaUI.Habitaciones.HabitacionesDto>
+
+@{
+    ViewBag.Title = "Reservas";
+}
+
+<h2>Reservas</h2>
+
+@if (TempData["Mensaje"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["Mensaje"]
+    </div>
+}
+
+<hr />
+
+<h4>Consultar Reserva</h4>
+
+<div class="row mb-4">
+    <div class="col-md-4">
+        <label for="idReserva" class="form-label">
+            ID de Reserva
+        </label>
+
+        <input type="number"
+               id="idReserva"
+               class="form-control"
+               placeholder="Ingrese el ID de la reserva"
+               min="1" />
+    </div>
+
+    <div class="col-md-2 d-flex align-items-end">
+        <button type="button"
+                id="btnBuscarReserva"
+                class="btn btn-primary">
+            Buscar
+        </button>
+    </div>
+</div>
+
+<div id="mensajeBusqueda"
+     class="alert alert-danger"
+     style="display:none;">
+</div>
+
+<hr />
+
+<h4>Habitaciones Disponibles</h4>
+
+<div class="table-responsive">
+    <table class="table table-striped table-bordered align-middle">
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Huéspedes</th>
+                <th>Camas</th>
+                <th>Baños</th>
+                <th>Ubicación</th>
+                <th>Costo Limpieza</th>
+                <th>Costo Reserva</th>
+                <th>Tipo</th>
+                <th>Acción</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@Html.DisplayFor(modelItem => item.nombre)</td>
+                    <td>@Html.DisplayFor(modelItem => item.cantHuespedes)</td>
+                    <td>@Html.DisplayFor(modelItem => item.cantCamas)</td>
+                    <td>@Html.DisplayFor(modelItem => item.cantBanos)</td>
+                    <td>@Html.DisplayFor(modelItem => item.ubicacion)</td>
+                    <td>@Html.DisplayFor(modelItem => item.costoLimpieza)</td>
+                    <td>@Html.DisplayFor(modelItem => item.costoReserva)</td>
+
+                    <td>
+                        @{
+                            string tipo = "";
+
+                            switch (item.tipoHabitacion)
+                            {
+                                case 1:
+                                    tipo = "Junior";
+                                    break;
+
+                                case 2:
+                                    tipo = "Superior";
+                                    break;
+
+                                case 3:
+                                    tipo = "Suite";
+                                    break;
+
+                                default:
+                                    tipo = "Desconocido";
+                                    break;
+                            }
+                        }
+
+                        @tipo
+                    </td>
+
+                    <td>
+                        @Html.ActionLink(
+                            "Reservar",
+                            "Create",
+                            new
+                            {
+                                id_habitacion = item.id,
+                                p_costoreserva = item.costoReserva,
+                                p_costolimpieza = item.costoLimpieza
+                            },
+                            new
+                            {
+                                @class = "btn btn-sm btn-primary"
+                            })
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+
+<!-- MODAL -->
+<div class="modal fade"
+     id="modalReserva"
+     tabindex="-1"
+     aria-hidden="true">
+
+    <div class="modal-dialog modal-lg">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title">
+                    Detalle de Reserva
+                </h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+
+            </div>
+
+            <div class="modal-body"
+                 id="contenidoReserva">
+
+                Cargando...
+
+            </div>
+
+            <div class="modal-footer">
+
+                <button type="button"
+                        class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                    Cerrar
+                </button>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+@section scripts
+{
+    <script>
+
+        $(document).ready(function () {
+
+            $("#btnBuscarReserva").click(function () {
+
+                var idReserva = $("#idReserva").val();
+
+                $("#mensajeBusqueda").hide();
+
+                if (idReserva === "" || parseInt(idReserva) <= 0) {
+
+                    $("#mensajeBusqueda")
+                        .text("Debe ingresar un ID de reserva válido.")
+                        .show();
+
+                    return;
+                }
+
+                $.ajax({
+
+                    url: '@Url.Action("BuscarReservaAjax", "Reserva")',
+
+                    type: 'GET',
+
+                    data: {
+                        id: idReserva
+                    },
+
+                    success: function (respuesta) {
+
+                        if (respuesta.success) {
+
+                            $("#contenidoReserva").html(respuesta.html);
+
+                            var modal =
+                                new bootstrap.Modal(
+                                    document.getElementById("modalReserva")
+                                );
+
+                            modal.show();
+
+                        }
+                        else {
+
+                            $("#mensajeBusqueda")
+                                .text(respuesta.mensaje)
+                                .show();
+                        }
+                    },
+
+                    error: function () {
+
+                        $("#mensajeBusqueda")
+                            .text("Ocurrió un error al consultar la reserva.")
+                            .show();
+                    }
+                });
+
+            });
+
+        });
+
+    </script>
+}

@@ -1,0 +1,717 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CasoPractico1_AaronAguilera\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera\\views\\reserva\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|solutionrelative:casopractico1_aaronaguilera\\views\\reserva\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera\\views\\reserva\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|solutionrelative:casopractico1_aaronaguilera\\views\\reserva\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera\\controllers\\reservacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|solutionrelative:casopractico1_aaronaguilera\\controllers\\reservacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera\\controllers\\habitacionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|solutionrelative:casopractico1_aaronaguilera\\controllers\\habitacionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|solutionrelative:casopractico1_aaronaguilera\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1_AaronAguilera.Abstracciones\\CasoPractico1_AaronAguilera.Abstracciones.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.abstracciones\\modelosparaui\\habitaciones\\reservaadministrativadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1_AaronAguilera.Abstracciones\\CasoPractico1_AaronAguilera.Abstracciones.csproj|solutionrelative:casopractico1_aaronaguilera.abstracciones\\modelosparaui\\habitaciones\\reservaadministrativadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera\\views\\reserva\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|solutionrelative:casopractico1_aaronaguilera\\views\\reserva\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|solutionrelative:casopractico1_aaronaguilera\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|solutionrelative:casopractico1_aaronaguilera\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2B166A0-849D-44A8-8FE3-400EA4C4301C}|CasoPractico1_AaronAguilera.LogicaDeNegocio\\CasoPractico1_AaronAguilera.LogicaDeNegocio.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.logicadenegocio\\reserva\\agregarreserva\\agregarreservaln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2B166A0-849D-44A8-8FE3-400EA4C4301C}|CasoPractico1_AaronAguilera.LogicaDeNegocio\\CasoPractico1_AaronAguilera.LogicaDeNegocio.csproj|solutionrelative:casopractico1_aaronaguilera.logicadenegocio\\reserva\\agregarreserva\\agregarreservaln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1_AaronAguilera.Abstracciones\\CasoPractico1_AaronAguilera.Abstracciones.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.abstracciones\\modelosparaui\\habitaciones\\reservadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1_AaronAguilera.Abstracciones\\CasoPractico1_AaronAguilera.Abstracciones.csproj|solutionrelative:casopractico1_aaronaguilera.abstracciones\\modelosparaui\\habitaciones\\reservadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1_AaronAguilera.AccesoADatos\\CasoPractico1_AaronAguilera.AccesoADatos.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.accesoadatos\\reserva\\agregarreserva\\agregarreservaad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1_AaronAguilera.AccesoADatos\\CasoPractico1_AaronAguilera.AccesoADatos.csproj|solutionrelative:casopractico1_aaronaguilera.accesoadatos\\reserva\\agregarreserva\\agregarreservaad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1_AaronAguilera.AccesoADatos\\CasoPractico1_AaronAguilera.AccesoADatos.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.accesoadatos\\habitaciones\\agregarhabitacion\\agregarhabitacionad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1_AaronAguilera.AccesoADatos\\CasoPractico1_AaronAguilera.AccesoADatos.csproj|solutionrelative:casopractico1_aaronaguilera.accesoadatos\\habitaciones\\agregarhabitacion\\agregarhabitacionad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1_AaronAguilera.AccesoADatos\\CasoPractico1_AaronAguilera.AccesoADatos.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.accesoadatos\\entidades\\reservaadministrativaad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1_AaronAguilera.AccesoADatos\\CasoPractico1_AaronAguilera.AccesoADatos.csproj|solutionrelative:casopractico1_aaronaguilera.accesoadatos\\entidades\\reservaadministrativaad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1_AaronAguilera.AccesoADatos\\CasoPractico1_AaronAguilera.AccesoADatos.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.accesoadatos\\entidades\\reservaad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1_AaronAguilera.AccesoADatos\\CasoPractico1_AaronAguilera.AccesoADatos.csproj|solutionrelative:casopractico1_aaronaguilera.accesoadatos\\entidades\\reservaad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1_AaronAguilera.Abstracciones\\CasoPractico1_AaronAguilera.Abstracciones.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.abstracciones\\accesoadatos\\reserva\\agregarreserva\\iagregarreservaad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1_AaronAguilera.Abstracciones\\CasoPractico1_AaronAguilera.Abstracciones.csproj|solutionrelative:casopractico1_aaronaguilera.abstracciones\\accesoadatos\\reserva\\agregarreserva\\iagregarreservaad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1_AaronAguilera.Abstracciones\\CasoPractico1_AaronAguilera.Abstracciones.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.abstracciones\\logicadenegocios\\reserva\\agregarreserva\\iagregarreservaln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1_AaronAguilera.Abstracciones\\CasoPractico1_AaronAguilera.Abstracciones.csproj|solutionrelative:casopractico1_aaronaguilera.abstracciones\\logicadenegocios\\reserva\\agregarreserva\\iagregarreservaln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|solutionrelative:casopractico1_aaronaguilera\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1_AaronAguilera.Abstracciones\\CasoPractico1_AaronAguilera.Abstracciones.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.abstracciones\\logicadenegocios\\reserva\\listarreservaporid\\ilistarreservaporidln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1_AaronAguilera.Abstracciones\\CasoPractico1_AaronAguilera.Abstracciones.csproj|solutionrelative:casopractico1_aaronaguilera.abstracciones\\logicadenegocios\\reserva\\listarreservaporid\\ilistarreservaporidln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2B166A0-849D-44A8-8FE3-400EA4C4301C}|CasoPractico1_AaronAguilera.LogicaDeNegocio\\CasoPractico1_AaronAguilera.LogicaDeNegocio.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.logicadenegocio\\habitaciones\\agregarhabitacion\\agregarhabitacionln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2B166A0-849D-44A8-8FE3-400EA4C4301C}|CasoPractico1_AaronAguilera.LogicaDeNegocio\\CasoPractico1_AaronAguilera.LogicaDeNegocio.csproj|solutionrelative:casopractico1_aaronaguilera.logicadenegocio\\habitaciones\\agregarhabitacion\\agregarhabitacionln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1_AaronAguilera.Abstracciones\\CasoPractico1_AaronAguilera.Abstracciones.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.abstracciones\\logicadenegocios\\habitaciones\\agregarhabitacon\\iagregarhabitacionln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1_AaronAguilera.Abstracciones\\CasoPractico1_AaronAguilera.Abstracciones.csproj|solutionrelative:casopractico1_aaronaguilera.abstracciones\\logicadenegocios\\habitaciones\\agregarhabitacon\\iagregarhabitacionln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1_AaronAguilera.AccesoADatos\\CasoPractico1_AaronAguilera.AccesoADatos.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.accesoadatos\\reserva\\listarreserva\\listarreservaad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1_AaronAguilera.AccesoADatos\\CasoPractico1_AaronAguilera.AccesoADatos.csproj|solutionrelative:casopractico1_aaronaguilera.accesoadatos\\reserva\\listarreserva\\listarreservaad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera\\views\\habitaciones\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|solutionrelative:casopractico1_aaronaguilera\\views\\habitaciones\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera\\views\\habitaciones\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|solutionrelative:casopractico1_aaronaguilera\\views\\habitaciones\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1_AaronAguilera.AccesoADatos\\CasoPractico1_AaronAguilera.AccesoADatos.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.accesoadatos\\reserva\\listarreservaporid\\listarreservaporidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1_AaronAguilera.AccesoADatos\\CasoPractico1_AaronAguilera.AccesoADatos.csproj|solutionrelative:casopractico1_aaronaguilera.accesoadatos\\reserva\\listarreservaporid\\listarreservaporidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2B166A0-849D-44A8-8FE3-400EA4C4301C}|CasoPractico1_AaronAguilera.LogicaDeNegocio\\CasoPractico1_AaronAguilera.LogicaDeNegocio.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.logicadenegocio\\reserva\\listarreservaporid\\listarreservaporidln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2B166A0-849D-44A8-8FE3-400EA4C4301C}|CasoPractico1_AaronAguilera.LogicaDeNegocio\\CasoPractico1_AaronAguilera.LogicaDeNegocio.csproj|solutionrelative:casopractico1_aaronaguilera.logicadenegocio\\reserva\\listarreservaporid\\listarreservaporidln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2B166A0-849D-44A8-8FE3-400EA4C4301C}|CasoPractico1_AaronAguilera.LogicaDeNegocio\\CasoPractico1_AaronAguilera.LogicaDeNegocio.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.logicadenegocio\\habitaciones\\listarreservaporhabitacion\\listarreservaporhabitacionln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2B166A0-849D-44A8-8FE3-400EA4C4301C}|CasoPractico1_AaronAguilera.LogicaDeNegocio\\CasoPractico1_AaronAguilera.LogicaDeNegocio.csproj|solutionrelative:casopractico1_aaronaguilera.logicadenegocio\\habitaciones\\listarreservaporhabitacion\\listarreservaporhabitacionln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2B166A0-849D-44A8-8FE3-400EA4C4301C}|CasoPractico1_AaronAguilera.LogicaDeNegocio\\CasoPractico1_AaronAguilera.LogicaDeNegocio.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.logicadenegocio\\habitaciones\\habitacionporid\\habitacionporidln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2B166A0-849D-44A8-8FE3-400EA4C4301C}|CasoPractico1_AaronAguilera.LogicaDeNegocio\\CasoPractico1_AaronAguilera.LogicaDeNegocio.csproj|solutionrelative:casopractico1_aaronaguilera.logicadenegocio\\habitaciones\\habitacionporid\\habitacionporidln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1_AaronAguilera.Abstracciones\\CasoPractico1_AaronAguilera.Abstracciones.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.abstracciones\\accesoadatos\\reserva\\listarreservaporid\\ilistarreservaporidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1_AaronAguilera.Abstracciones\\CasoPractico1_AaronAguilera.Abstracciones.csproj|solutionrelative:casopractico1_aaronaguilera.abstracciones\\accesoadatos\\reserva\\listarreservaporid\\ilistarreservaporidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1_AaronAguilera.Abstracciones\\CasoPractico1_AaronAguilera.Abstracciones.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.abstracciones\\modelosparaui\\habitaciones\\habitacionesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1_AaronAguilera.Abstracciones\\CasoPractico1_AaronAguilera.Abstracciones.csproj|solutionrelative:casopractico1_aaronaguilera.abstracciones\\modelosparaui\\habitaciones\\habitacionesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1_AaronAguilera.AccesoADatos\\CasoPractico1_AaronAguilera.AccesoADatos.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.accesoadatos\\contexto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1_AaronAguilera.AccesoADatos\\CasoPractico1_AaronAguilera.AccesoADatos.csproj|solutionrelative:casopractico1_aaronaguilera.accesoadatos\\contexto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1_AaronAguilera.AccesoADatos\\CasoPractico1_AaronAguilera.AccesoADatos.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.accesoadatos\\habitaciones\\habitacionporid\\habitacionporidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1_AaronAguilera.AccesoADatos\\CasoPractico1_AaronAguilera.AccesoADatos.csproj|solutionrelative:casopractico1_aaronaguilera.accesoadatos\\habitaciones\\habitacionporid\\habitacionporidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera\\views\\habitaciones\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|solutionrelative:casopractico1_aaronaguilera\\views\\habitaciones\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1_AaronAguilera.AccesoADatos\\CasoPractico1_AaronAguilera.AccesoADatos.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.accesoadatos\\habitaciones\\listarreservaporhabitacion\\listarreservaporhabitacionad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1_AaronAguilera.AccesoADatos\\CasoPractico1_AaronAguilera.AccesoADatos.csproj|solutionrelative:casopractico1_aaronaguilera.accesoadatos\\habitaciones\\listarreservaporhabitacion\\listarreservaporhabitacionad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera\\views\\habitaciones\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{226ED521-1835-41CF-B73E-1031628B278C}|CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.UI.csproj|solutionrelative:casopractico1_aaronaguilera\\views\\habitaciones\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1_AaronAguilera.AccesoADatos\\CasoPractico1_AaronAguilera.AccesoADatos.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.accesoadatos\\habitaciones\\listadohabitacion\\listadohabitacionad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1_AaronAguilera.AccesoADatos\\CasoPractico1_AaronAguilera.AccesoADatos.csproj|solutionrelative:casopractico1_aaronaguilera.accesoadatos\\habitaciones\\listadohabitacion\\listadohabitacionad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1_AaronAguilera.Abstracciones\\CasoPractico1_AaronAguilera.Abstracciones.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.abstracciones\\logicadenegocios\\reserva\\listarreserva\\ilistarreservaln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1_AaronAguilera.Abstracciones\\CasoPractico1_AaronAguilera.Abstracciones.csproj|solutionrelative:casopractico1_aaronaguilera.abstracciones\\logicadenegocios\\reserva\\listarreserva\\ilistarreservaln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2B166A0-849D-44A8-8FE3-400EA4C4301C}|CasoPractico1_AaronAguilera.LogicaDeNegocio\\CasoPractico1_AaronAguilera.LogicaDeNegocio.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.logicadenegocio\\reserva\\listarreserva\\listarreservaln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2B166A0-849D-44A8-8FE3-400EA4C4301C}|CasoPractico1_AaronAguilera.LogicaDeNegocio\\CasoPractico1_AaronAguilera.LogicaDeNegocio.csproj|solutionrelative:casopractico1_aaronaguilera.logicadenegocio\\reserva\\listarreserva\\listarreservaln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2B166A0-849D-44A8-8FE3-400EA4C4301C}|CasoPractico1_AaronAguilera.LogicaDeNegocio\\CasoPractico1_AaronAguilera.LogicaDeNegocio.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.logicadenegocio\\habitaciones\\listadohabitacion\\listadohabitacionln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2B166A0-849D-44A8-8FE3-400EA4C4301C}|CasoPractico1_AaronAguilera.LogicaDeNegocio\\CasoPractico1_AaronAguilera.LogicaDeNegocio.csproj|solutionrelative:casopractico1_aaronaguilera.logicadenegocio\\habitaciones\\listadohabitacion\\listadohabitacionln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1_AaronAguilera.Abstracciones\\CasoPractico1_AaronAguilera.Abstracciones.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.abstracciones\\accesoadatos\\reserva\\listarreserva\\ilistarreservaad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6DCEC80-ED1E-48FB-9115-7DAFBB2A4FB7}|CasoPractico1_AaronAguilera.Abstracciones\\CasoPractico1_AaronAguilera.Abstracciones.csproj|solutionrelative:casopractico1_aaronaguilera.abstracciones\\accesoadatos\\reserva\\listarreserva\\ilistarreservaad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1_AaronAguilera.AccesoADatos\\CasoPractico1_AaronAguilera.AccesoADatos.csproj|d:\\casopractico1_aaronaguilera\\casopractico1_aaronaguilera.accesoadatos\\entidades\\habitacionesad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAE67100-5A11-4576-9D50-DC0362514C65}|CasoPractico1_AaronAguilera.AccesoADatos\\CasoPractico1_AaronAguilera.AccesoADatos.csproj|solutionrelative:casopractico1_aaronaguilera.accesoadatos\\entidades\\habitacionesad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReservaController.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Controllers\\ReservaController.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera\\Controllers\\ReservaController.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Controllers\\ReservaController.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera\\Controllers\\ReservaController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAwwDwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T20:37:43.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T20:38:25.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AgregarReservaAD.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.AccesoADatos\\Reserva\\AgregarReserva\\AgregarReservaAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.AccesoADatos\\Reserva\\AgregarReserva\\AgregarReservaAD.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.AccesoADatos\\Reserva\\AgregarReserva\\AgregarReservaAD.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.AccesoADatos\\Reserva\\AgregarReserva\\AgregarReservaAD.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T22:24:02.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReservaAdministrativaDto.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.Abstracciones\\ModelosParaUI\\Habitaciones\\ReservaAdministrativaDto.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.Abstracciones\\ModelosParaUI\\Habitaciones\\ReservaAdministrativaDto.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.Abstracciones\\ModelosParaUI\\Habitaciones\\ReservaAdministrativaDto.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.Abstracciones\\ModelosParaUI\\Habitaciones\\ReservaAdministrativaDto.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAuwDkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T21:09:38.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAB9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T20:44:49.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Views\\Reserva\\Details.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera\\Views\\Reserva\\Details.cshtml",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Views\\Reserva\\Details.cshtml",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera\\Views\\Reserva\\Details.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAFgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T21:26:38.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Views\\Reserva\\Index.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera\\Views\\Reserva\\Index.cshtml",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Views\\Reserva\\Index.cshtml",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera\\Views\\Reserva\\Index.cshtml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAG0AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T20:38:52.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HabitacionesController.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Controllers\\HabitacionesController.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera\\Controllers\\HabitacionesController.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Controllers\\HabitacionesController.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera\\Controllers\\HabitacionesController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAA9wDMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T20:37:47.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Views\\Reserva\\Create.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera\\Views\\Reserva\\Create.cshtml",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Views\\Reserva\\Create.cshtml",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera\\Views\\Reserva\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T22:42:45.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AgregarReservaLN.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.LogicaDeNegocio\\Reserva\\AgregarReserva\\AgregarReservaLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.LogicaDeNegocio\\Reserva\\AgregarReserva\\AgregarReservaLN.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.LogicaDeNegocio\\Reserva\\AgregarReserva\\AgregarReservaLN.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.LogicaDeNegocio\\Reserva\\AgregarReserva\\AgregarReservaLN.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAB8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T22:31:40.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T23:35:27.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AgregarHabitacionAD.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.AccesoADatos\\Habitaciones\\AgregarHabitacion\\AgregarHabitacionAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.AccesoADatos\\Habitaciones\\AgregarHabitacion\\AgregarHabitacionAD.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.AccesoADatos\\Habitaciones\\AgregarHabitacion\\AgregarHabitacionAD.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.AccesoADatos\\Habitaciones\\AgregarHabitacion\\AgregarHabitacionAD.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwB4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T22:24:09.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ReservaDto.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.Abstracciones\\ModelosParaUI\\Habitaciones\\ReservaDto.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.Abstracciones\\ModelosParaUI\\Habitaciones\\ReservaDto.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.Abstracciones\\ModelosParaUI\\Habitaciones\\ReservaDto.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.Abstracciones\\ModelosParaUI\\Habitaciones\\ReservaDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T21:12:38.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ReservaAdministrativaAD.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.AccesoADatos\\Entidades\\ReservaAdministrativaAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.AccesoADatos\\Entidades\\ReservaAdministrativaAD.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.AccesoADatos\\Entidades\\ReservaAdministrativaAD.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.AccesoADatos\\Entidades\\ReservaAdministrativaAD.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T20:29:26.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ReservaAD.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.AccesoADatos\\Entidades\\ReservaAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.AccesoADatos\\Entidades\\ReservaAD.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.AccesoADatos\\Entidades\\ReservaAD.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.AccesoADatos\\Entidades\\ReservaAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T20:27:03.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IAgregarReservaAD.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.Abstracciones\\AccesoADatos\\Reserva\\AgregarReserva\\IAgregarReservaAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.Abstracciones\\AccesoADatos\\Reserva\\AgregarReserva\\IAgregarReservaAD.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.Abstracciones\\AccesoADatos\\Reserva\\AgregarReserva\\IAgregarReservaAD.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.Abstracciones\\AccesoADatos\\Reserva\\AgregarReserva\\IAgregarReservaAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T22:28:32.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IAgregarReservaLN.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.Abstracciones\\LogicaDeNegocios\\Reserva\\AgregarReserva\\IAgregarReservaLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.Abstracciones\\LogicaDeNegocios\\Reserva\\AgregarReserva\\IAgregarReservaLN.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.Abstracciones\\LogicaDeNegocios\\Reserva\\AgregarReserva\\IAgregarReservaLN.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.Abstracciones\\LogicaDeNegocios\\Reserva\\AgregarReserva\\IAgregarReservaLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T22:38:24.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IListarReservaPorIdLN.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.Abstracciones\\LogicaDeNegocios\\Reserva\\ListarReservaPorId\\IListarReservaPorIdLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.Abstracciones\\LogicaDeNegocios\\Reserva\\ListarReservaPorId\\IListarReservaPorIdLN.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.Abstracciones\\LogicaDeNegocios\\Reserva\\ListarReservaPorId\\IListarReservaPorIdLN.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.Abstracciones\\LogicaDeNegocios\\Reserva\\ListarReservaPorId\\IListarReservaPorIdLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T21:22:45.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T22:48:00.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AgregarHabitacionLN.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.LogicaDeNegocio\\Habitaciones\\AgregarHabitacion\\AgregarHabitacionLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.LogicaDeNegocio\\Habitaciones\\AgregarHabitacion\\AgregarHabitacionLN.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.LogicaDeNegocio\\Habitaciones\\AgregarHabitacion\\AgregarHabitacionLN.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.LogicaDeNegocio\\Habitaciones\\AgregarHabitacion\\AgregarHabitacionLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T22:30:40.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IAgregarHabitacionLN.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.Abstracciones\\LogicaDeNegocios\\Habitaciones\\AgregarHabitacon\\IAgregarHabitacionLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.Abstracciones\\LogicaDeNegocios\\Habitaciones\\AgregarHabitacon\\IAgregarHabitacionLN.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.Abstracciones\\LogicaDeNegocios\\Habitaciones\\AgregarHabitacon\\IAgregarHabitacionLN.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.Abstracciones\\LogicaDeNegocios\\Habitaciones\\AgregarHabitacon\\IAgregarHabitacionLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T22:29:01.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "HabitacionPorIdLN.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.LogicaDeNegocio\\Habitaciones\\HabitacionPorId\\HabitacionPorIdLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.LogicaDeNegocio\\Habitaciones\\HabitacionPorId\\HabitacionPorIdLN.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.LogicaDeNegocio\\Habitaciones\\HabitacionPorId\\HabitacionPorIdLN.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.LogicaDeNegocio\\Habitaciones\\HabitacionPorId\\HabitacionPorIdLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T21:20:26.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ListarReservaPorIdLN.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.LogicaDeNegocio\\Reserva\\ListarReservaPorId\\ListarReservaPorIdLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.LogicaDeNegocio\\Reserva\\ListarReservaPorId\\ListarReservaPorIdLN.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.LogicaDeNegocio\\Reserva\\ListarReservaPorId\\ListarReservaPorIdLN.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.LogicaDeNegocio\\Reserva\\ListarReservaPorId\\ListarReservaPorIdLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T21:20:19.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Views\\Habitaciones\\Details.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera\\Views\\Habitaciones\\Details.cshtml",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Views\\Habitaciones\\Details.cshtml",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera\\Views\\Habitaciones\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T20:41:55.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ListarReservaAD.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.AccesoADatos\\Reserva\\ListarReserva\\ListarReservaAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.AccesoADatos\\Reserva\\ListarReserva\\ListarReservaAD.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.AccesoADatos\\Reserva\\ListarReserva\\ListarReservaAD.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.AccesoADatos\\Reserva\\ListarReserva\\ListarReservaAD.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwBgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T20:32:56.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ListarReservaPorHabitacionLN.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.LogicaDeNegocio\\Habitaciones\\ListarReservaPorHabitacion\\ListarReservaPorHabitacionLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.LogicaDeNegocio\\Habitaciones\\ListarReservaPorHabitacion\\ListarReservaPorHabitacionLN.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.LogicaDeNegocio\\Habitaciones\\ListarReservaPorHabitacion\\ListarReservaPorHabitacionLN.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.LogicaDeNegocio\\Habitaciones\\ListarReservaPorHabitacion\\ListarReservaPorHabitacionLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T21:20:33.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Views\\Habitaciones\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera\\Views\\Habitaciones\\Edit.cshtml",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Views\\Habitaciones\\Edit.cshtml",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera\\Views\\Habitaciones\\Edit.cshtml",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAHoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T20:28:19.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IListarReservaPorIdAD.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.Abstracciones\\AccesoADatos\\Reserva\\ListarReservaPorId\\IListarReservaPorIdAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.Abstracciones\\AccesoADatos\\Reserva\\ListarReservaPorId\\IListarReservaPorIdAD.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.Abstracciones\\AccesoADatos\\Reserva\\ListarReservaPorId\\IListarReservaPorIdAD.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.Abstracciones\\AccesoADatos\\Reserva\\ListarReservaPorId\\IListarReservaPorIdAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T21:19:36.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "HabitacionesDto.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.Abstracciones\\ModelosParaUI\\Habitaciones\\HabitacionesDto.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.Abstracciones\\ModelosParaUI\\Habitaciones\\HabitacionesDto.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.Abstracciones\\ModelosParaUI\\Habitaciones\\HabitacionesDto.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.Abstracciones\\ModelosParaUI\\Habitaciones\\HabitacionesDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T21:13:33.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ListarReservaPorIdAD.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.AccesoADatos\\Reserva\\ListarReservaPorId\\ListarReservaPorIdAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.AccesoADatos\\Reserva\\ListarReservaPorId\\ListarReservaPorIdAD.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.AccesoADatos\\Reserva\\ListarReservaPorId\\ListarReservaPorIdAD.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.AccesoADatos\\Reserva\\ListarReservaPorId\\ListarReservaPorIdAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T21:08:10.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Contexto.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.AccesoADatos\\Contexto.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.AccesoADatos\\Contexto.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.AccesoADatos\\Contexto.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.AccesoADatos\\Contexto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T21:09:05.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "HabitacionPorIdAD.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.AccesoADatos\\Habitaciones\\HabitacionPorId\\HabitacionPorIdAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.AccesoADatos\\Habitaciones\\HabitacionPorId\\HabitacionPorIdAD.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.AccesoADatos\\Habitaciones\\HabitacionPorId\\HabitacionPorIdAD.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.AccesoADatos\\Habitaciones\\HabitacionPorId\\HabitacionPorIdAD.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T21:06:49.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ListarReservaPorHabitacionAD.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.AccesoADatos\\Habitaciones\\ListarReservaPorHabitacion\\ListarReservaPorHabitacionAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.AccesoADatos\\Habitaciones\\ListarReservaPorHabitacion\\ListarReservaPorHabitacionAD.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.AccesoADatos\\Habitaciones\\ListarReservaPorHabitacion\\ListarReservaPorHabitacionAD.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.AccesoADatos\\Habitaciones\\ListarReservaPorHabitacion\\ListarReservaPorHabitacionAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T20:43:05.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Views\\Habitaciones\\Index.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera\\Views\\Habitaciones\\Index.cshtml",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Views\\Habitaciones\\Index.cshtml",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera\\Views\\Habitaciones\\Index.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAC8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T20:41:56.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Views\\Habitaciones\\Create.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera\\Views\\Habitaciones\\Create.cshtml",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera\\Views\\Habitaciones\\Create.cshtml",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera\\Views\\Habitaciones\\Create.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T20:41:54.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IListarReservaLN.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.Abstracciones\\LogicaDeNegocios\\Reserva\\ListarReserva\\IListarReservaLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.Abstracciones\\LogicaDeNegocios\\Reserva\\ListarReserva\\IListarReservaLN.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.Abstracciones\\LogicaDeNegocios\\Reserva\\ListarReserva\\IListarReservaLN.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.Abstracciones\\LogicaDeNegocios\\Reserva\\ListarReserva\\IListarReservaLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T20:36:55.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ListarReservaLN.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.LogicaDeNegocio\\Reserva\\ListarReserva\\ListarReservaLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.LogicaDeNegocio\\Reserva\\ListarReserva\\ListarReservaLN.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.LogicaDeNegocio\\Reserva\\ListarReserva\\ListarReservaLN.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.LogicaDeNegocio\\Reserva\\ListarReserva\\ListarReservaLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T20:34:55.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ListadoHabitacionLN.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.LogicaDeNegocio\\Habitaciones\\ListadoHabitacion\\ListadoHabitacionLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.LogicaDeNegocio\\Habitaciones\\ListadoHabitacion\\ListadoHabitacionLN.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.LogicaDeNegocio\\Habitaciones\\ListadoHabitacion\\ListadoHabitacionLN.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.LogicaDeNegocio\\Habitaciones\\ListadoHabitacion\\ListadoHabitacionLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T20:35:35.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IListarReservaAD.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.Abstracciones\\AccesoADatos\\Reserva\\ListarReserva\\IListarReservaAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.Abstracciones\\AccesoADatos\\Reserva\\ListarReserva\\IListarReservaAD.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.Abstracciones\\AccesoADatos\\Reserva\\ListarReserva\\IListarReservaAD.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.Abstracciones\\AccesoADatos\\Reserva\\ListarReserva\\IListarReservaAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T20:33:59.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ListadoHabitacionAD.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.AccesoADatos\\Habitaciones\\ListadoHabitacion\\ListadoHabitacionAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.AccesoADatos\\Habitaciones\\ListadoHabitacion\\ListadoHabitacionAD.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.AccesoADatos\\Habitaciones\\ListadoHabitacion\\ListadoHabitacionAD.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.AccesoADatos\\Habitaciones\\ListadoHabitacion\\ListadoHabitacionAD.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T20:32:35.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "HabitacionesAD.cs",
+              "DocumentMoniker": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.AccesoADatos\\Entidades\\HabitacionesAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1_AaronAguilera.AccesoADatos\\Entidades\\HabitacionesAD.cs",
+              "ToolTip": "D:\\CasoPractico1_AaronAguilera\\CasoPractico1_AaronAguilera.AccesoADatos\\Entidades\\HabitacionesAD.cs",
+              "RelativeToolTip": "CasoPractico1_AaronAguilera.AccesoADatos\\Entidades\\HabitacionesAD.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T20:30:45.653Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

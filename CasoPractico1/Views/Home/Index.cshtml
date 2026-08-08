@@ -1,0 +1,104 @@
+﻿@{
+    ViewBag.Title = "Inicio";
+}
+
+<div class="p-5 mb-5 bg-primary text-white rounded-4 shadow text-center">
+    <h1 class="display-4 fw-bold">Sistema de Reservas Hotel</h1>
+    <p class="lead">
+        Bienvenido al sistema de administración y reservación de habitaciones.
+    </p>
+
+    @if (!Request.IsAuthenticated)
+    {
+        <hr class="my-4" />
+
+        <p>Inicie sesión o cree una cuenta para utilizar el sistema.</p>
+
+        @Html.ActionLink(
+            "Iniciar Sesión",
+            "Login",
+            "Account",
+            null,
+            new { @class = "btn btn-light btn-lg me-2" })
+
+        @Html.ActionLink(
+            "Registrarse",
+            "Register",
+            "Account",
+            null,
+            new { @class = "btn btn-outline-light btn-lg" })
+    }
+    else
+    {
+        <hr class="my-4" />
+
+        <h4>Bienvenido</h4>
+        <h5>@User.Identity.Name</h5>
+
+        <br />
+
+        if (User.IsInRole("Administrador"))
+        {
+            @Html.ActionLink(
+                "Administrar Habitaciones",
+                "Index",
+                "Habitaciones",
+                null,
+                new { @class = "btn btn-light btn-lg me-2" })
+
+            @Html.ActionLink(
+                "Reserva Administrativa",
+                "ReservaAdministrativa",
+                "Habitaciones",
+                null,
+                new { @class = "btn btn-outline-light btn-lg" })
+        }
+
+        if (User.IsInRole("Cliente"))
+        {
+            @Html.ActionLink(
+                "Ir a Reservas",
+                "Index",
+                "Reserva",
+                null,
+                new { @class = "btn btn-light btn-lg" })
+        }
+    }
+</div>
+
+<div class="row text-center">
+
+    <div class="col-md-4 mb-4">
+        <div class="card shadow h-100">
+            <div class="card-body">
+                <h3>🏨 Habitaciones</h3>
+                <p>
+                    Consulte la disponibilidad y administre las habitaciones del hotel.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+        <div class="card shadow h-100">
+            <div class="card-body">
+                <h3>📅 Reservas</h3>
+                <p>
+                    Realice reservas y consulte su información de manera rápida y sencilla.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+        <div class="card shadow h-100">
+            <div class="card-body">
+                <h3>🔒 Seguridad</h3>
+                <p>
+                    Acceso controlado mediante autenticación y roles de Administrador y Cliente.
+                </p>
+            </div>
+        </div>
+    </div>
+
+</div>

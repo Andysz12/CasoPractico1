@@ -1,0 +1,12 @@
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera.Abstracciones\bin\Debug\CasoPractico1_AaronAguilera.Abstracciones.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera.Abstracciones\bin\Debug\CasoPractico1_AaronAguilera.Abstracciones.pdb
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera.Abstracciones\obj\Debug\CasoPractico1.Abstracciones.csproj.AssemblyReference.cache
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera.Abstracciones\obj\Debug\CasoPractico1.Abstracciones.csproj.CoreCompileInputs.cache
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera.Abstracciones\obj\Debug\CasoPractico1_AaronAguilera.Abstracciones.dll
+C:\Users\rjosu\Downloads\CasosPresencial\CasoPractico\CasoPractico1\CasoPractico1_AaronAguilera.Abstracciones\obj\Debug\CasoPractico1_AaronAguilera.Abstracciones.pdb
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1.Abstracciones\bin\Debug\CasoPractico1_AaronAguilera.Abstracciones.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1.Abstracciones\bin\Debug\CasoPractico1_AaronAguilera.Abstracciones.pdb
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1.Abstracciones\obj\Debug\CasoPractico1.Abstracciones.csproj.AssemblyReference.cache
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1.Abstracciones\obj\Debug\CasoPractico1.Abstracciones.csproj.CoreCompileInputs.cache
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1.Abstracciones\obj\Debug\CasoPractico1_AaronAguilera.Abstracciones.dll
+C:\Users\andy1\OneDrive\Documentos\Octavo cuatri\CasoPractico1\CasoPractico1.Abstracciones\obj\Debug\CasoPractico1_AaronAguilera.Abstracciones.pdb

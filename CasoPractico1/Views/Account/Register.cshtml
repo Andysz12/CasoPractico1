@@ -1,0 +1,86 @@
+﻿@model CasoPractico1.UI.Models.RegisterViewModel
+
+@{
+    ViewBag.Title = "Registrarse";
+}
+
+<h2>Registro de Usuario</h2>
+
+@using (Html.BeginForm("Register", "Account", FormMethod.Post, new { @class = "form-horizontal" }))
+{
+    @Html.AntiForgeryToken()
+
+    @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+
+    <div class="form-group">
+        @Html.LabelFor(m => m.Email)
+
+        @Html.TextBoxFor(m => m.Email,
+            new { @class = "form-control" })
+
+        @Html.ValidationMessageFor(m => m.Email,
+            "",
+            new { @class = "text-danger" })
+    </div>
+
+    <div class="form-group">
+        @Html.LabelFor(m => m.Password)
+
+        @Html.PasswordFor(m => m.Password,
+            new { @class = "form-control" })
+
+        @Html.ValidationMessageFor(m => m.Password,
+            "",
+            new { @class = "text-danger" })
+    </div>
+
+    <div class="form-group">
+        @Html.LabelFor(m => m.ConfirmPassword)
+
+        @Html.PasswordFor(m => m.ConfirmPassword,
+            new { @class = "form-control" })
+
+        @Html.ValidationMessageFor(m => m.ConfirmPassword,
+            "",
+            new { @class = "text-danger" })
+    </div>
+
+    <div class="form-group">
+        @Html.LabelFor(m => m.Rol)
+
+        @Html.DropDownListFor(
+            m => m.Rol,
+            new List<SelectListItem>
+            {
+                new SelectListItem
+                {
+                    Text = "Administrador",
+                    Value = "Administrador"
+                },
+                new SelectListItem
+                {
+                    Text = "Cliente",
+                    Value = "Cliente"
+                }
+            },
+            "-- Seleccione un rol --",
+            new { @class = "form-control" })
+
+        @Html.ValidationMessageFor(m => m.Rol,
+            "",
+            new { @class = "text-danger" })
+    </div>
+
+    <br />
+
+    <button type="submit" class="btn btn-primary">
+        Registrarse
+    </button>
+}
+
+<hr />
+
+<p>
+    ¿Ya tienes una cuenta?
+    @Html.ActionLink("Iniciar sesión", "Login", "Account")
+</p>
